@@ -8,7 +8,7 @@ import Book from "../Components/UI/Book";
 const BookInfo = ({ books, addToCart, cart }) => {
   const { id } = useParams();
   const book = books.find((book) => +book.id === +id);
-  const [added, setAdded] = useState(false);
+  const [, setAdded] = useState(false);
   function addBookToCart() {
     setAdded(true);
     addToCart(book);
